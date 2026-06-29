@@ -1,0 +1,74 @@
+/* Card Container */
+.card {
+  width: 18rem;
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(11, 30, 58, 0.15);
+  transition: all 0.3s ease;
+  margin: 20px auto;
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(255, 92, 57, 0.25);
+}
+
+/* Image */
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.08);
+}
+
+/* Card Body */
+.card-body {
+  padding: 18px;
+  text-align: center;
+}
+
+/* Title */
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0b1e3a;
+  margin-bottom: 8px;
+}
+
+/* Text */
+.card-text {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* Button */
+.btn-primary {
+  background: linear-gradient(90deg, #0b1e3a, #1a3a6b);
+  border: none;
+  border-radius: 30px;
+  padding: 8px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.btn-primary:hover {
+  background: #ff5c39;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+  }
+}

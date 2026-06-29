@@ -1,0 +1,56 @@
+.container {
+  padding: 60px 20px;
+}
+
+/* Badge image styling */
+.col-md-4 img {
+  width: 220px;
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(11, 30, 58, 0.15);
+}
+
+/* Team name heading */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0b1e3a;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+/* Info rows (Stadium, Country, Founded) */
+.col-md-8 p strong {
+  color: #0b1e3a;
+  font-weight: 700;
+}
+
+.col-md-8 p {
+  font-size: 1rem;
+  color: #4b5563;
+  margin-bottom: 12px;
+}
+
+/* Description paragraph - last p, the long text */
+.col-md-8 p:last-child {
+  margin-top: 20px;
+  line-height: 1.8;
+  text-align: justify;
+  color: #4b5563;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .col-md-4, .col-md-8 {
+    text-align: center !important;
+  }
+
+  .col-md-8 {
+    margin-top: 30px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,80 @@
+/* Main Section */
+.container {
+  padding: 80px 20px;
+  background: #f8fafc;
+}
+
+/* Row Alignment */
+.row {
+  align-items: center;
+  gap: 30px;
+}
+
+/* Image Styling */
+.col img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(11, 30, 58, 0.15);
+}
+
+/* Text Column */
+.col:last-child {
+  text-align: left;
+  padding: 20px;
+}
+
+/* Paragraph Styling */
+.col p {
+  color: #4b5563;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 16px;
+  text-align: justify;
+}
+
+/* Highlight First Paragraph */
+.col p:first-child {
+  font-size: 1.1rem;
+  color: #0b1e3a;
+  font-weight: 500;
+}
+
+/* Page Heading */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0b1e3a;
+  letter-spacing: 1px;
+}
+
+/* FAQ Section Heading */
+h2 {
+  color: #0b1e3a;
+  font-weight: 700;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .col p {
+    text-align: center;
+  }
+
+  .col img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 50px 15px;
+  }
+
+  .col p {
+    font-size: 0.95rem;
+  }
+}

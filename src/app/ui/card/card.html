@@ -1,0 +1,14 @@
+<div class="card" style="width: 18rem;">
+  <img [src]="teamData.strBadge" class="card-img-top p-3" alt="..." style="height: 200px; object-fit: contain;">
+
+  <div class="card-body">
+    <h5 class="card-title">{{teamData.strTeam}}</h5>
+    <p class="card-text">{{teamData.strStadium}}</p>
+    <a class="btn btn-primary" [routerLink]="['/team-detail', teamData.idTeam]">
+      View Details
+    </a>
+  </div>
+</div>
+
+
+
